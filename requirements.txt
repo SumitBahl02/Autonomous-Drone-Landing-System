@@ -1,0 +1,81 @@
+# Autonomous Drone Landing System - Requirements
+# Author: Sumit Bahl (2022eeb1217)
+
+# Core Scientific Computing
+numpy>=1.21.0
+scipy>=1.7.0
+matplotlib>=3.5.0
+
+# Computer Vision
+opencv-python>=4.5.0
+opencv-contrib-python>=4.5.0
+pillow>=8.3.0
+
+# Machine Learning
+tensorflow>=2.8.0
+scikit-learn>=1.0.0
+pandas>=1.3.0
+
+# Signal Processing
+pyaudio>=0.2.11
+sounddevice>=0.4.0
+
+# Robotics and Control
+pyserial>=3.5
+pymavlink>=2.4.0
+
+# Communication
+paho-mqtt>=1.5.0
+pyzmq>=22.0.0
+websockets>=10.0
+
+# 3D Visualization
+mayavi>=4.7.0
+plotly>=5.0.0
+
+# Data Analysis
+jupyter>=1.0.0
+notebook>=6.4.0
+ipywidgets>=7.6.0
+
+# Hardware Interfaces
+RPi.GPIO>=0.7.0  # For Raspberry Pi GPIO
+spidev>=3.5      # For SPI communication
+smbus>=1.1       # For I2C communication
+
+# RF and SDR
+pyrtlsdr>=0.2.9
+gnuradio>=3.8.0
+
+# Testing and Development
+pytest>=6.2.0
+pytest-cov>=2.12.0
+unittest-xml-reporting>=3.0.0
+
+# Documentation
+sphinx>=4.0.0
+sphinx-rtd-theme>=0.5.0
+
+# Code Quality
+pylint>=2.9.0
+black>=21.0.0
+flake8>=3.9.0
+
+# Utilities
+tqdm>=4.61.0
+colorama>=0.4.4
+python-dateutil>=2.8.0
+
+# Configuration
+pyyaml>=5.4.0
+configparser>=5.0.0
+
+# Simulation (Optional - for Gazebo/AirSim integration)
+gym>=0.18.0
+stable-baselines3>=1.2.0
+
+# Hardware-specific (uncomment as needed)
+# adafruit-circuitpython-motor>=3.3.0    # For motor control
+# adafruit-circuitpython-servokit>=1.3.0 # For servo control
+# adafruit-circuitpython-bno055>=5.0.0   # For IMU
+# adafruit-circuitpython-gps>=3.7.0      # For GPS module
